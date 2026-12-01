@@ -108,6 +108,12 @@ public:
     Korad,
     RigolDG,
     OwonP4000,
+    OwonXDM,
+    Manson,
+    Motech,
+    GwInstekGPD,
+    GwInstekPSP,
+    PeakTech2025A,
     EndOfList              // new stuff always before!
   };
 
